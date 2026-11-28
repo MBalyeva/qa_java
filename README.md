@@ -5,7 +5,7 @@
 ## Что сделано
 - Написаны юнит-тесты для классов Animal, Cat, Feline, Lion.
 - Cat и Feline протестированы с параметризацией (getFood, getKittens).
-- Lion изолирован от Feline через интерфейс FelineBehavior, зависимости замоканы через Mockito.
+- Lion изолирован от Feline через интерфейс Feline, зависимости замоканы через Mockito.
 
 ## Запуск
 
@@ -13,3 +13,8 @@
 
 ```bash
 mvn clean verify
+```
+
+## Покрытие кода тестами
+
+[Отчёт о покрытии кода (JaCoCo)](target/site/jacoco/index.html)

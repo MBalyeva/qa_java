@@ -12,6 +12,7 @@ import static org.mockito.Mockito.mock;
 
 @RunWith(Parameterized.class)
 public class LionManeParameterizedTest {
+
     private final String sex;
     private final boolean expectedMane;
 
@@ -22,12 +23,12 @@ public class LionManeParameterizedTest {
 
     @Parameterized.Parameters(name = "sex = {0}, mane = {1}")
     public static Collection<Object[]> data() {
-        return Arrays.asList(new Object[][] {{"Самец", true}, {"Самка", false}});
+        return Arrays.asList(new Object[][]{{"Самец", true}, {"Самка", false}});
     }
 
     @Test
     public void doesHaveManeMatchesSex() throws Exception {
-        Lion lion = new Lion(sex, mock(FelineBehavior.class));
+        Lion lion = new Lion(sex, mock(Feline.class));
         assertEquals(expectedMane, lion.doesHaveMane());
     }
 }

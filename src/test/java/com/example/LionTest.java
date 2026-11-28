@@ -12,7 +12,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 public class LionTest {
-    private final FelineBehavior feline = mock(FelineBehavior.class);
+    private final Feline feline = mock(Feline.class);
 
     @Test
     public void getKittensReturnsCountFromFeline() throws Exception {
